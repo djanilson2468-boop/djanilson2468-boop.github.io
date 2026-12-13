@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.djanilson2468_boop.twa",
+    "sha256_cert_fingerprints": ["19:C1:91:F2:A0:64:A5:B7:EC:75:9B:13:A5:E3:84:0A:40:44:1A:24:F3:E2:DA:93:6D:45:D1:C0:7B:C2:21:71"]
+  }
+}]
