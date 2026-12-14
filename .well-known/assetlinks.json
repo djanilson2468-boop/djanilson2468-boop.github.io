@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.djanilson2468_boop.twa",
-        "sha256_cert_fingerprints": ["7F:98:81:D4:39:A4:44:A6:C0:65:40:1B:AE:AB:D3:CF:72:BF:7D:8B:3D:66:7A:05:77:65:D7:6A:EB:D6:8C:8D"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.djanilson2468_boop.twa",
+      "sha256_cert_fingerprints": [
+        "7F:98:81:D4:39:A4:44:A6:C0:65:40:1B:AE:AB:D3:CF:72:BF:7D:8B:3D:66:7A:05:77:65:D7:6A:EB:D6:8C:8D",
+        "3E:E8:43:CE:53:3A:BE:A3:17:BF:67:1D:FB:C3:D0:DD:EB:6D:8E:77:E1:96:48:66:CF:E4:91:19:B1:96:1A:7D"
+      ]
+    }
+  }
+]
